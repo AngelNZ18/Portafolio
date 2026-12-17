@@ -15,6 +15,7 @@ function enlacesProyecto(p, conDetalle){
     ? `<button type="button" class="enlace-tarjeta ver-proyecto" data-id="${esc(p.id)}">Ver detalles${nombre} <span aria-hidden="true">+</span></button>`
     : `<a class="enlace-tarjeta" href="projects.html#${encodeURIComponent(p.id)}">Ver detalles${nombre} <span aria-hidden="true">→</span></a>`;
   html += enlaceExterno(e.demo, `Ver demo${nombre} <span aria-hidden="true">↗</span>`, 'enlace-tarjeta');
+  html += enlaceExterno(e.pagina, `Ver página${nombre} <span aria-hidden="true">↗</span>`, 'enlace-tarjeta');
   html += enlaceExterno(e.codigo, `<i class="fa-brands fa-github" aria-hidden="true"></i> Ver código${nombre}`, 'enlace-tarjeta secundario');
   html += enlaceExterno(e.drive, `<i class="fa-solid fa-folder-open" aria-hidden="true"></i> Ver archivos${nombre}`, 'enlace-tarjeta secundario');
   return html;
@@ -116,6 +117,7 @@ function abrirProyecto(id){
 
   const acciones = [
     enlaceExterno(e.demo, 'Ver demo <span aria-hidden="true">↗</span>', 'btn-type1'),
+    enlaceExterno(e.pagina, `Ver página${nombre} <span aria-hidden="true">↗</span>`, 'enlace-tarjeta');
     enlaceExterno(e.codigo, '<span><i class="fa-brands fa-github" aria-hidden="true"></i> Ver código en GitHub</span> <span aria-hidden="true">↗</span>', 'btn-type2'),
     enlaceExterno(e.drive, '<span><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Ver archivos del proyecto</span> <span aria-hidden="true">↗</span>', 'btn-type2'),
     enlaceExterno(e.documentacion, '<span><i class="fa-solid fa-book-open" aria-hidden="true"></i> Documentación</span> <span aria-hidden="true">↗</span>', 'btn-type2')
