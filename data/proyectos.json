@@ -132,7 +132,7 @@
     "institucion": "Escolar: UP",
     "anio": "",
     "areas": ["Desarrollo de software"],
-    "destacado": true,
+    "destacado": false,
     "imagen": "assets/img/proyectos/discord-bot.jpg",
     "imagen_alt": "Conversación de Discord en la que el bot responde a los comandos ping, add y embed",
     "resumen": "Bot de Discord en JavaScript que automatiza tareas y mejora la interacción en servidores: comandos personalizados, sistema de niveles y administración básica, con datos en MongoDB.",
@@ -195,7 +195,7 @@
     "institucion": "",
     "anio": "2026",
     "areas": ["Desarrollo web"],
-    "destacado": false,
+    "destacado": true,
     "imagen": "assets/img/proyectos/rox-bazart.jpg",
     "imagen_alt": "Página de inicio de Rox Bazart con su nombre, su logotipo y los botones para ver el catálogo y escribir por WhatsApp",
     "resumen": "Sitio web para Rox Bazart, un negocio de manualidades para cada fiesta del año: catálogo por temporada con buscador, galería de fotos y una lista de piezas que se envía por WhatsApp con el mensaje ya escrito.",
@@ -214,7 +214,8 @@
     "tecnologias": ["HTML", "CSS", "JavaScript", "Bootstrap", "JSON", "Python"],
     "equipo": [],
     "enlaces": {
-      "demo": "https://bazart-web.github.io/Rox/",
+      "demo": "",
+      "pagina": "https://bazart-web.github.io/Rox/",
       "codigo": "",
       "drive": "",
       "documentacion": ""
