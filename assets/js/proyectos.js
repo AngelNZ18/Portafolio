@@ -117,7 +117,7 @@ function abrirProyecto(id){
 
   const acciones = [
     enlaceExterno(e.demo, 'Ver demo <span aria-hidden="true">↗</span>', 'btn-type1'),
-    enlaceExterno(e.pagina, `Ver página${nombre} <span aria-hidden="true">↗</span>`, 'enlace-tarjeta');
+    enlaceExterno(e.pagina, 'Ver página <span aria-hidden="true">↗</span>', 'btn-type1'),
     enlaceExterno(e.codigo, '<span><i class="fa-brands fa-github" aria-hidden="true"></i> Ver código en GitHub</span> <span aria-hidden="true">↗</span>', 'btn-type2'),
     enlaceExterno(e.drive, '<span><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Ver archivos del proyecto</span> <span aria-hidden="true">↗</span>', 'btn-type2'),
     enlaceExterno(e.documentacion, '<span><i class="fa-solid fa-book-open" aria-hidden="true"></i> Documentación</span> <span aria-hidden="true">↗</span>', 'btn-type2')
